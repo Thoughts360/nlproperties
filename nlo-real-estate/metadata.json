@@ -1,0 +1,7 @@
+{
+  "name": "NLO Real Estate",
+  "description": "A production-ready real estate application featuring luxury listings, advanced search filters, and an admin dashboard.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
